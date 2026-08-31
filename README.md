@@ -45,7 +45,7 @@ const leaf = {
   fueled_by  : ["black coffee", "manga", "sour things"],
   allergic_to: ["spicy food", "bugs in production", "hot weather"],
 
-  portfolio  : "https://ha-neko.github.io/aleaf",
+  portfolio  : "https://aleaf.is-a.dev",
   dms        : "open",
 };
 ```
@@ -99,13 +99,13 @@ const leaf = {
 ## <span style="color:#9FE1CB">~</span> <span style="color:#5DCAA5">leaf</span><span style="color:#85b7eb">/</span><span style="color:#ed93b1">reach_me.sh</span>
 
 ```
-  ╭──────────────────────────────────────────╮
+  ╭─────────────────────────╮
   │                                          │
-  │  [WEB]   ha-neko.github.io/aleaf         │
+  │  [WEB]   aleaf.is-a.dev                  │
   │  [MAIL]  dms: open — feel free to say hi!│
   │  [GAME]  game dev chat / leafeon talk    │
   │                                          │
-  ╰──────────────────────────────────────────╯
+  ╰─────────────────────────╯
 ```
 
 <div align="center">
