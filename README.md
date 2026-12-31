@@ -16,7 +16,7 @@
 <br>
 
 <!-- AGE-BADGE-START -->
-![](https://img.shields.io/badge/age-17-85b7eb?style=flat-square&labelColor=d0e8f5&color=85b7eb)
+![](https://img.shields.io/badge/age-18-85b7eb?style=flat-square&labelColor=d0e8f5&color=85b7eb)
 <!-- AGE-BADGE-END -->
 ![](https://img.shields.io/badge/pronouns-any_pronouns-5DCAA5?style=flat-square&labelColor=d4f0e5&color=5DCAA5)
 ![](https://img.shields.io/badge/type-grass_coder-ed93b1?style=flat-square&labelColor=fbeaf2&color=ed93b1)
